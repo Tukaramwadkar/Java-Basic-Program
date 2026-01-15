@@ -1,0 +1,9 @@
+public class DecrementApp
+{
+	public static void main (String[] x)
+	{
+		int a=23, b;
+		b=a++;
+		System.out.printf("A=%d\tB=%d\n",a,b);
+	}
+}
